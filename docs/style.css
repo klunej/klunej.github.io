@@ -63,3 +63,7 @@ h1 em{margin-top:-.045em;line-height:.89}
  .poster .sculpture{display:block;position:absolute;left:-51%;top:27%;width:225%;height:73%;max-width:none;transform:none;}
  .poster .sculpture img{display:block;width:100%;height:auto;max-width:none;object-fit:cover;}
 }
+
+/* v1.4 — essay feature; the approved hero and mobile art are unchanged. */
+.essays-feature .essay-feature-card{border-top:1px solid #11100e77;border-bottom:1px solid #11100e77;padding:1.55rem 0 1.8rem;max-width:760px;margin:2.2rem 0 1.35rem}.essay-feature-card h3{font-size:clamp(28px,3.2vw,48px);line-height:1.08;letter-spacing:-.04em;margin:.55em 0 .45em}.essay-feature-link,.essay-archive-link{display:inline-flex;align-items:center;gap:.45em;color:var(--blue);font:500 12px/1.5 var(--mono);letter-spacing:.1em;text-transform:uppercase;min-height:44px}.essay-feature-link{margin-top:.65rem}.essay-feature-link svg,.essay-archive-link svg{flex:none;width:18px;height:18px}.essay-archive-link{color:var(--ink)}
+@media(max-width:760px){.header nav{gap:clamp(4px,1.5vw,10px);font-size:clamp(9px,2.7vw,11px);letter-spacing:.065em;white-space:nowrap}.essays-feature .essay-feature-card{margin-top:1.2rem}}
