@@ -42,8 +42,8 @@
 </script>
 <style>
 /* v1.7 — editorial emphasis */
-.header nav .nav-essays{color:var(--blue);font-weight:700;display:inline-flex;align-items:center;gap:.55em;white-space:nowrap}
-.header nav .nav-essays::before{content:"";display:block;width:2px;height:1.55em;background:currentColor;transform:skew(-27deg);flex:none}
+.header nav .nav-essays{color:var(--blue);font-weight:700;white-space:nowrap}
+.header nav .nav-essays-separator{color:var(--blue)}
 .header nav .nav-essays:hover{text-decoration:underline;text-underline-offset:.25em}
 @media(min-width:761px) and (min-aspect-ratio:5/4){.latest-essay{top:67%}}
 @media(min-width:761px) and (max-aspect-ratio:5/4){.latest-essay{left:61%;top:70%;right:4%}}
@@ -60,12 +60,11 @@
  .latest-essay .panel-copy{gap:5px}
  .latest-essay .panel-rule.short{margin:2px 0 0}
 }
-@media(max-width:380px){.header nav .nav-essays{gap:.35em}}
 </style>
 </head>
 <body><main id="top">
 <section class="poster" aria-labelledby="hero-title">
-<header class="header"><a href="#top" class="brand" aria-label="Marcin Górzny — home">Marcin<br>Górzny<span aria-hidden="true"></span></a><nav aria-label="Main navigation"><a href="#about">About</a><span aria-hidden="true">/</span><a href="#perspective">Perspective</a><a class="nav-essays" href="essays/">Essays</a><span aria-hidden="true">/</span><a href="#contact">Contact</a></nav></header>
+<header class="header"><a href="#top" class="brand" aria-label="Marcin Górzny — home">Marcin<br>Górzny<span aria-hidden="true"></span></a><nav aria-label="Main navigation"><a href="#about">About</a><span aria-hidden="true">/</span><a href="#perspective">Perspective</a><span class="nav-essays-separator" aria-hidden="true">/</span><a class="nav-essays" href="essays/">Essays</a><span aria-hidden="true">/</span><a href="#contact">Contact</a></nav></header>
 <div class="collage collage-top" aria-hidden="true"></div><div class="collage collage-bottom" aria-hidden="true"></div><div class="collage scrap" aria-hidden="true"></div><div class="ink-transfer transfer-top" aria-hidden="true"></div><div class="ink-transfer transfer-bottom" aria-hidden="true"></div><div class="paper-fragment" aria-hidden="true"></div>
 <svg class="guides" aria-hidden="true" viewBox="0 0 1672 941" preserveAspectRatio="none" fill="none"><path d="M 579 214 A 380 380 0 0 1 1018 105 M 544 548 A 380 380 0 0 0 1018 790" stroke="currentColor" stroke-width="1" opacity=".55"/><path d="M 690 111 l 6 16 M 849 80 v16 M 582 203 l12 15 M 537 545 l28 35 M 537 573 l29 -16 M 807 40 v25 M 794 52 h26 M 1422 130 h34 v35 M 1456 426 v20 h-20 M 241 834 v34 M 224 851 h34 M 410 173 h18 M 419 164 v18 M 1191 776 h17 M 1200 768 v17 M 569 581 l-8 9 M 637 699 l-8 10" stroke="currentColor" stroke-width="1.2" opacity=".7"/><path d="M 655 718 Q 824 802 1018 776" stroke="currentColor" opacity=".5" stroke-dasharray="3 5"/></svg>
 <p class="place micro">Est. in curiosity /<br>Based in Gdańsk<span></span></p><div class="blue-band" aria-hidden="true"></div>
