@@ -15,3 +15,16 @@ html{scrollbar-gutter:stable}
 .global-header a:focus-visible{outline:2px solid currentColor;outline-offset:5px}
 @media(max-width:760px){.global-header{display:grid;grid-template-columns:minmax(0,1fr);padding:24px 6% 16px;gap:22px}.global-header .global-brand{width:158px}.global-header .global-nav{justify-content:flex-start;gap:clamp(4px,1.5vw,10px);font-size:clamp(9px,2.7vw,11px);letter-spacing:.065em;padding:0}}
 @media print{.global-header{display:none!important}}
+
+/* v1.10 — accessibility and shared utility links. Preserve existing header rhythm. */
+.global-header .global-nav a{position:relative}
+.global-header .global-nav a::before{content:"";position:absolute;inset:-6px 0}
+@media(max-width:760px){.global-header .global-nav a::before{inset:-12px 0}}
+.global-header .global-brand{min-height:24px}
+.skip-link{position:absolute;top:0;left:1rem;z-index:110;transform:translateY(-140%);background:#fcfaf6;color:#11100e;padding:12px 16px;font:600 14px/1.4 var(--sans,Arial,sans-serif);text-decoration:underline}
+.skip-link:focus{transform:translateY(0);outline:2px solid #1c13ec;outline-offset:2px}
+.footer-links{display:flex;flex-wrap:wrap;gap:12px 24px}
+.rss-link{margin-top:24px}
+@media(forced-colors:active){.global-brand img{forced-color-adjust:none;background:#f5efe5}.global-header a:focus-visible{outline-color:Highlight}}
+@media(max-width:340px){.global-header .global-nav{gap:4px;letter-spacing:.04em}}
+@media print{.skip-link,.rss-link{display:none!important}}

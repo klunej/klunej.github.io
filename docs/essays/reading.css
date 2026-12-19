@@ -1,0 +1,51 @@
+/* v1.9 — progressive editorial reading tools, no external dependencies. */
+.reading-progress[hidden],.citation-copy[hidden]{display:none}
+.reading-progress{position:fixed;inset:0 0 auto;height:3px;z-index:100;background:transparent;pointer-events:none}
+.reading-progress span{display:block;width:100%;height:100%;background:#1c13ec;transform:scaleX(0);transform-origin:left center}
+.reading-sidebar{display:none}
+.ref-body{min-width:0;flex:1}
+.ref-return{display:flex;flex-wrap:wrap;align-items:center;gap:4px 14px;padding-top:5px}
+.essay .ref-back,.essay .ref-other{font:500 12px/1.5 var(--mono);color:var(--blue)}
+.essay .ref-back{display:inline-flex;align-items:center;min-height:28px;text-decoration:none}
+.essay .ref-back:hover{text-decoration:underline}
+.essay .ref-other a{display:inline-flex;align-items:center;justify-content:center;min-width:24px;min-height:28px;color:var(--blue)}
+.essay sup a:target{outline:2px solid var(--blue);outline-offset:3px;background:#e8e8ff}
+.citation-panel{border-top:1px solid var(--line);margin:2rem 0;padding-top:1.5rem}
+.essay .citation-panel h2{font:700 13px/1.5 var(--mono);text-transform:uppercase;letter-spacing:.1em;margin:0 0 .85rem;color:var(--blue)}
+.essay .citation-panel p{font-size:.9em;overflow-wrap:anywhere;line-height:1.6}
+.citation-copy{font:500 12px/1.5 var(--mono);letter-spacing:.07em;color:var(--blue);border:1px solid var(--line);background:transparent;padding:10px 14px;min-height:44px;cursor:pointer}
+.citation-copy:hover{border-color:var(--blue)}.citation-copy:focus-visible,.table-wrap:focus-visible{outline:2px solid var(--blue);outline-offset:4px}
+.citation-status{font:12px/1.5 var(--mono);display:inline-block;margin-left:12px}
+.table-wrap{max-width:100%;overflow-x:auto;margin:1.4em 0 1.6em}
+.essay .table-wrap table{margin:0}
+.essay .table-wrap caption{caption-side:top}
+.essay .table-wrap th{overflow-wrap:normal}
+.essay .matrix tbody tr:first-child td:nth-child(2){background:#e8e8ff;color:#15109e}
+.essay .matrix tbody tr:nth-child(2) td:nth-child(2){background:transparent;color:inherit}
+.essay .table-wrap tbody tr:first-of-type th{border-top:0}
+@media(min-width:1320px){
+ .reading-enhanced{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,776px) minmax(0,1fr);grid-template-rows:auto auto auto;column-gap:28px;max-width:1600px;padding-inline:32px}
+ .reading-enhanced>.breadcrumbs,.reading-enhanced>.essay,.reading-enhanced>.essay-end{grid-column:2;min-width:0}
+ .reading-enhanced>.breadcrumbs{grid-row:1}
+ .reading-enhanced>.essay,.reading-enhanced>.reading-sidebar{grid-row:2}
+ .reading-enhanced>.essay-end{grid-row:3}
+ .reading-enhanced>.reading-sidebar{grid-column:3;display:block;position:sticky;top:24px;align-self:start;max-height:calc(100vh - 48px);overflow:auto;padding:8px 4px 8px 17px;border-left:1px solid var(--line)}
+ .reading-sidebar nav{display:block}.reading-sidebar .sidebar-label{font:700 11px/1.5 var(--mono);text-transform:uppercase;letter-spacing:.09em;color:var(--blue);margin:0 0 12px}
+ .reading-sidebar ol{margin:0;padding:0;list-style:none}
+ .reading-sidebar a{display:block;padding:5px 0;font:400 13px/1.35 var(--sans);color:#55514a;text-decoration:none}
+ .reading-sidebar a[aria-current="location"]{color:var(--blue);font-weight:700}
+ .reading-sidebar a:hover{text-decoration:underline}
+ .reading-enhanced .contents{display:none}
+}
+@media(max-width:650px){
+ .essay .table-wrap .six{display:table;width:100%!important;min-width:560px;table-layout:auto;font-size:14px}
+ .essay .table-wrap .six thead{display:table-header-group}
+ .essay .table-wrap .six tbody{display:table-row-group;width:auto!important;padding:0;border:0}
+ .essay .table-wrap .six tr,.essay .table-wrap .six tr:first-of-type{display:table-row;position:static;width:auto!important;height:auto;overflow:visible;clip-path:none;padding:0;border:0}
+ .essay .table-wrap .six th,.essay .table-wrap .six td{display:table-cell;width:auto!important;padding:10px 8px;border-bottom:1px solid var(--line)}
+ .essay .table-wrap .six th{color:var(--ink)}.essay .table-wrap .six td:nth-child(2){font-weight:400}
+ .essay .table-wrap .matrix{min-width:390px}
+ .citation-status{display:block;margin:8px 0 0}
+}
+@media(forced-colors:active){.reading-progress span{background:Highlight;forced-color-adjust:none}}
+@media print{.reading-progress,.reading-sidebar,.citation-copy,.citation-status,.ref-return{display:none!important}.reading-enhanced{display:block}.table-wrap{overflow:visible}.essay .table-wrap table{min-width:0!important}}
