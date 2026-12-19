@@ -53,7 +53,20 @@
 .entry-actions .index-pdf svg{width:17px;height:17px}.entry-actions a:hover{text-decoration:underline}
 @media(max-width:650px){.editorial-index{padding:42px 6% 60px}.index-masthead{grid-template-columns:minmax(0,1fr) 40px;gap:12px;padding-bottom:48px}.editorial-index h1{font-size:clamp(38px,10.6vw,63px);margin-bottom:20px;letter-spacing:-.06em}.index-title-block .kicker{font-size:10px;margin-bottom:20px}.index-slash{width:40px;align-self:start;margin-top:55px}.index-intro{font-size:17px}.index-entry{grid-template-columns:42px minmax(0,1fr);gap:14px;padding:27px 0 30px}.entry-number{font-size:33px}.entry-number span{display:none}.entry-content h2{font-size:clamp(25px,6.8vw,36px)}.entry-date{font-size:10px;margin-bottom:10px}.entry-deck{font-size:16px}.entry-actions{gap:4px 20px}.entry-actions a{font-size:11px}.essay-index-page .site-header nav{flex-wrap:wrap}}
 @media(max-width:360px){.index-masthead{grid-template-columns:minmax(0,1fr) 30px;gap:9px}.index-slash{width:30px}.editorial-index h1{font-size:37px}.index-entry{grid-template-columns:32px minmax(0,1fr);gap:10px}.entry-number{font-size:28px}}
-</style></head><body class="essay-index-page"><a class="skip-link" href="#content">Skip to content</a><header class="site-header"><a aria-label="Marcin Górzny — home" class="site-brand" href="/">Marcin<br/>Górzny<span aria-hidden="true"></span></a><nav aria-label="Main navigation"><a href="/#about">About</a><a href="/#perspective">Perspective</a><a aria-current="page" class="active" href="/essays/">Essays</a><a href="/#contact">Contact</a></nav></header><main class="archive editorial-index" id="content">
+</style><style>
+/* v1.7.2 — match homepage navigation; retain editorial header and active section. */
+.site-header nav{font:500 clamp(10px,.92vw,16px)/1.52 var(--mono);letter-spacing:.15em;text-transform:uppercase;gap:2.2vw;padding-top:.12em}
+.site-header nav > span{opacity:.75}
+.site-header nav .nav-essays-separator{color:var(--blue)}
+.site-header nav a.nav-essays{color:var(--blue);font-weight:700;white-space:nowrap}
+.site-header nav a:hover{color:var(--blue);text-decoration:underline;text-underline-offset:.25em}
+@media(max-width:760px){
+ .site-header{display:grid;grid-template-columns:1fr;padding:24px 6%;gap:22px}
+ .site-header nav,.essay-index-page .site-header nav{gap:clamp(4px,1.5vw,10px);font-size:clamp(9px,2.7vw,11px);letter-spacing:.065em;white-space:nowrap;flex-wrap:nowrap;justify-content:flex-start}
+ .site-header nav a{padding:10px 0}
+}
+</style>
+</head><body class="essay-index-page"><a class="skip-link" href="#content">Skip to content</a><header class="site-header"><a aria-label="Marcin Górzny — home" class="site-brand" href="/">Marcin<br/>Górzny<span aria-hidden="true"></span></a><nav aria-label="Main navigation"><a href="/#about">About</a><span aria-hidden="true">/</span><a href="/#perspective">Perspective</a><span class="nav-essays-separator" aria-hidden="true">/</span><a aria-current="page" class="active nav-essays" href="/essays/">Essays</a><span aria-hidden="true">/</span><a href="/#contact">Contact</a></nav></header><main class="archive editorial-index" id="content">
 <section aria-labelledby="series-title" id="opportunity-gap">
 <div class="index-masthead">
 <div class="index-title-block">
